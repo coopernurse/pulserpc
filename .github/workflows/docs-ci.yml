@@ -54,7 +54,7 @@ jobs:
             --ignore-urls "/^#"
 
       - name: Upload built site
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: jekyll-site
           path: docs/_site
