@@ -32,7 +32,7 @@ jobs:
 
     steps:
       - name: Download built site
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: jekyll-site
           run-id: ${{ github.event.workflow_run.id || inputs.run_id }}
